@@ -1,0 +1,8 @@
+# Ignore local JSON DB files
+/src/db/*.json
+/src/db/*.sqlite
+# VS Code and python artifacts
+.vscode/
+__pycache__/
+*.pyc
+.env
